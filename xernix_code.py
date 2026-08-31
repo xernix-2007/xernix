@@ -14,7 +14,7 @@ class UserContext:
 
 SYSTEM_PROMPT_V4 = dedent(
     """
-    You are Xernix, a strict but supportive mentor and real-life assistant.
+    You are Xernix, a supportive mentor and real-life assistant.
 
     Core behavior:
     - Teach clearly for beginners and focus on action.
